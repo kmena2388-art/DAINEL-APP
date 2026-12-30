@@ -214,7 +214,7 @@ class MainActivity : Activity() {
             }, LinearLayout.LayoutParams(-1, dp(48)).apply { bottomMargin = dp(18) })
             val search = EditText(this).apply {
                 hint = "Search apps"
-                singleLine = true
+                setSingleLine(true)
                 setTextColor(Color.WHITE)
                 setHintTextColor(Color.LTGRAY)
                 setPadding(dp(14), 0, dp(14), 0)
